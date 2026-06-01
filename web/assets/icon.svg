@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="训练记录图标">
+  <rect width="512" height="512" rx="96" fill="#f7f4ed"/>
+  <circle cx="256" cy="118" r="48" fill="#f1b790"/>
+  <path d="M176 184c0-24 19-43 43-43h74c24 0 43 19 43 43v170c0 40-32 72-72 72h-16c-40 0-72-32-72-72V184z" fill="#e3644b"/>
+  <path d="M130 210c-20 18-42 34-66 48l-28-48c28-16 51-35 70-56 18-21 42-32 73-32h22v66h-22c-18 0-34 7-49 22z" fill="#16856b"/>
+  <path d="M382 210c20 18 42 34 66 48l28-48c-28-16-51-35-70-56-18-21-42-32-73-32h-22v66h22c18 0 34 7 49 22z" fill="#2f79b7"/>
+  <path d="M217 418h78l22 58h-52l-9-24-9 24h-52l22-58z" fill="#f1b84b"/>
+  <path d="M175 260h162" stroke="#fffaf1" stroke-width="20" stroke-linecap="round"/>
+  <path d="M205 316h102" stroke="#fffaf1" stroke-width="20" stroke-linecap="round"/>
+</svg>

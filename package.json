@@ -1,0 +1,13 @@
+{
+  "name": "workout-record",
+  "version": "0.1.0",
+  "private": true,
+  "description": "安卓健身训练记录应用",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:open": "cap open android",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

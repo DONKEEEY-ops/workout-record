@@ -1,0 +1,6 @@
+{
+  "appId": "com.mayn.workoutlog",
+  "appName": "训练记录",
+  "webDir": "web",
+  "bundledWebRuntime": false
+}

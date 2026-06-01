@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f7f4ed" />
+    <title>训练记录</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Workout Log</p>
+          <h1>训练记录</h1>
+        </div>
+        <button class="icon-button" id="installButton" type="button" title="安装到手机主屏" aria-label="安装到手机主屏">
+          <span aria-hidden="true">+</span>
+        </button>
+      </header>
+
+      <section class="hero-panel" aria-label="今日训练概览">
+        <div class="muscle-visual" aria-hidden="true">
+          <div class="body-map">
+            <span class="zone zone-chest">胸</span>
+            <span class="zone zone-back">背</span>
+            <span class="zone zone-shoulders">肩</span>
+            <span class="zone zone-legs">腿</span>
+          </div>
+        </div>
+        <div class="summary-grid">
+          <article>
+            <span>本次重点</span>
+            <strong id="currentFocus">待记录</strong>
+          </article>
+          <article>
+            <span>下一次</span>
+            <strong id="nextFocus">胸</strong>
+          </article>
+          <article>
+            <span>强度</span>
+            <strong id="intensityLabel">待评估</strong>
+          </article>
+          <article>
+            <span>建议休息</span>
+            <strong id="restLabel">先记录训练</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="workout-editor" aria-labelledby="recordTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Today</p>
+            <h2 id="recordTitle">记录本次训练</h2>
+          </div>
+          <input id="workoutDate" class="date-input" type="date" />
+        </div>
+
+        <div id="exerciseRows" class="exercise-list"></div>
+
+        <div class="action-row">
+          <button id="addRowButton" class="secondary-button" type="button">添加动作</button>
+          <button id="saveWorkoutButton" class="primary-button" type="button">保存训练</button>
+        </div>
+      </section>
+
+      <section class="recommendation-band" aria-labelledby="recommendTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Next</p>
+            <h2 id="recommendTitle">动作建议</h2>
+          </div>
+          <span id="recommendFocusBadge" class="focus-badge">胸</span>
+        </div>
+        <div id="recommendations" class="recommendation-list"></div>
+      </section>
+
+      <section class="history-section" aria-labelledby="historyTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">History</p>
+            <h2 id="historyTitle">训练历史</h2>
+          </div>
+          <button id="clearHistoryButton" class="ghost-button" type="button">清空</button>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </main>
+
+    <template id="exerciseRowTemplate">
+      <article class="exercise-row">
+        <div class="row-top">
+          <label>
+            <span>部位</span>
+            <select class="part-select"></select>
+          </label>
+          <button class="remove-row" type="button" title="删除动作" aria-label="删除动作">x</button>
+        </div>
+        <label>
+          <span>动作</span>
+          <select class="exercise-select"></select>
+        </label>
+        <div class="metric-grid">
+          <label>
+            <span>组数</span>
+            <input class="sets-input" type="number" min="1" max="12" value="4" />
+          </label>
+          <label>
+            <span>次数</span>
+            <input class="reps-input" type="number" min="1" max="50" value="10" />
+          </label>
+          <label>
+            <span>重量kg</span>
+            <input class="weight-input" type="number" min="0" max="400" step="2.5" value="0" />
+          </label>
+          <label>
+            <span>RPE</span>
+            <input class="rpe-input" type="number" min="1" max="10" step="0.5" value="7" />
+          </label>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "训练记录",
+  "short_name": "训练",
+  "description": "记录健身动作和组数，并给出强度、休息和下一练建议。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#16856b",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
